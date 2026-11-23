@@ -1,0 +1,14 @@
+{
+  "delivery": ["delivery", "delivered", "deliver", "shipping", "shipped", "ship", "arrived", "arrive",
+               "arrival", "late", "delayed", "delay", "package", "parcel", "courier", "tracking",
+               "dispatch", "driver"],
+  "price": ["price", "prices", "priced", "pricey", "cost", "costs", "expensive", "cheap", "cheaper",
+            "overpriced", "value", "money", "discount", "affordable", "fee", "fees", "worth", "paid"],
+  "quality": ["quality", "broken", "broke", "damaged", "defective", "faulty", "sturdy", "flimsy",
+              "durable", "material", "scratched", "cracked", "stitching", "fabric"],
+  "support": ["support", "service", "agent", "representative", "staff", "chat", "helpdesk", "ticket",
+              "refund", "replacement", "rude", "polite", "response", "responded", "reply", "replied",
+              "complaint"],
+  "app": ["app", "application", "website", "site", "login", "crash", "crashes", "crashed", "checkout",
+          "interface", "screen", "update", "updated", "bug", "bugs", "search", "page", "loading"]
+}

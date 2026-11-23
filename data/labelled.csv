@@ -1,0 +1,61 @@
+id,comment,themes,sentiment
+L01,"The delivery was fast and the package arrived in perfect condition.",delivery,positive
+L02,"Way too expensive for what you get.",price,negative
+L03,"The app crashes every time I try to check out.",app,negative
+L04,"Customer service was very helpful and polite.",support,positive
+L05,"The material feels cheap and flimsy.",quality,negative
+L06,"Great value for the money.",price,positive
+L07,"My order arrived two weeks late.",delivery,negative
+L08,"I love the new design of the app, so easy to use.",app,positive
+L09,"The support team never replied to my emails.",support,negative
+L10,"Not good at all. The product broke after two days.",quality,negative
+L11,"Fast shipping, I received it the next day.",delivery,positive
+L12,"It is okay. Nothing special.",,neutral
+L13,"The price went up again and I am not happy.",price,negative
+L14,"Login keeps failing on my phone.",app,negative
+L15,"Wonderful quality, sturdy and well made.",quality,positive
+L16,"Delivery was not bad, just a little slow.",delivery,neutral
+L17,"Oh great, another late delivery. Thanks a lot.",delivery,negative
+L18,"The agent solved my problem quickly.",support,positive
+L19,"Overpriced and the quality is poor.",price;quality,negative
+L20,"Package was damaged and nobody answered my chat.",delivery;quality;support,negative
+L21,"I would recommend this to a friend.",,positive
+L22,"Website is confusing and slow.",app,negative
+L23,"Refund was quick and the staff were friendly.",support,positive
+L24,"Nothing arrived and no one told me why.",delivery,negative
+L25,"The cost is fair for the quality.",price;quality,positive
+L26,"Terrible experience. Never buying again.",,negative
+L27,"The driver left the parcel outside in the rain.",delivery,negative
+L28,"App update fixed the bugs, works smoothly now.",app,positive
+L29,"Not worth the money.",price,negative
+L30,"I was pleased with the quick delivery.",delivery,positive
+L31,"No problem at all with my order, everything perfect.",,positive
+L32,"Support was useless and rude.",support,negative
+L33,"The screen freezes when I open the search page.",app,negative
+L34,"Cheaper than other shops, I am happy.",price,positive
+L35,"It arrived on time.",delivery,positive
+L36,"The box was crushed but the item inside was fine.",delivery,neutral
+L37,"Excellent customer support, they replied within minutes.",support,positive
+L38,"The price is not cheap but the quality is excellent.",price;quality,positive
+L39,"Checkout failed twice and I was charged anyway.",app,negative
+L40,"Shipping costs too much.",delivery;price,negative
+L41,"Love it! Best purchase this year.",,positive
+L42,"The delivery tracking is wrong and confusing.",delivery,negative
+L43,"Product stopped working after a week.",quality,negative
+L44,"Meh.",,neutral
+L45,"Very disappointed with the service and the long wait.",support,negative
+L46,"Never had a problem with the app, very reliable.",app,positive
+L47,"The app is not easy to use.",app,negative
+L48,"Not a bad price.",price,positive
+L49,"Items were scratched and the seller ignored me.",quality,negative
+L50,"Good price, fast delivery, friendly support.",price;delivery;support,positive
+L51,"Waited three weeks and still nothing.",delivery,negative
+L52,"I like the app but the delivery was slow.",app;delivery,neutral
+L53,"Fantastic! Everything was smooth.",,positive
+L54,"The staff did not respond and the response time was awful.",support,negative
+L55,"Fine for the price.",price,neutral
+L56,"Lost my parcel and nobody cares.",delivery,negative
+L57,"Surprisingly good quality for the money.",quality;price,positive
+L58,"I cannot log in to the website.",app,negative
+L59,"Wow, you really outdid yourselves. Only took a month to arrive.",delivery,negative
+L60,"Helpful agent, easy refund, would buy again.",support,positive

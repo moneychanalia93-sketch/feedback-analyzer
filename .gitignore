@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_private/
+report.csv
+sample_comments.csv
