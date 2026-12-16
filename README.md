@@ -1,13 +1,8 @@
-# feedback-analyzer
+# Customer feedback analysis
 
-A small command-line tool that reads customer comments from a CSV file and reports what customers talk about (themes) and how they feel (sentiment).
+This Python CLI groups CSV comments by theme, scores sentiment with rules and compares the results with star ratings. The examples use synthetic data.
 
-**It is rule-based word lists, not ML.** There is no machine learning and no language model. Every rule is a word in a list you can read and edit.
-
-It uses only the Python standard library (`csv`, `json`, `re`, `collections`, `argparse`, `unittest`). There is nothing to install. Python 3.13 was used; any recent Python 3 should work.
-
-> Built with AI assistance (Kiro). I designed the rules, reviewed the code, and ran the tests.
-> This is a learning project. It has not been used in production. All data in it is fake.
+Dropping common words can change the meaning of “not helpful.” The [analysis tests](tests/test_analyze.py) check that the sentiment step still sees negation. The [evaluator](feedback/evaluate.py) compares predictions with hand labels.
 
 ## What it does
 
@@ -273,3 +268,7 @@ tests/                 unittest tests
 ## License
 
 MIT. See `LICENSE`.
+
+## Development notes
+
+I designed the theme and sentiment rules, reviewed the code and ran the tests. I used Kiro for AI assistance during development. This project has not been deployed in production.
